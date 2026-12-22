@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://bosfpngofaypl"]
+
+[ext_resource type="Script" uid="uid://crae0fudtsvf7" path="res://town.gd" id="1_n3h16"]
+[ext_resource type="PackedScene" uid="uid://ca5yoh2gkx8s3" path="res://assets/town.glb" id="2_e6y83"]
+[ext_resource type="PackedScene" path="res://window_displays.tscn" id="3_78xes"]
+[ext_resource type="PackedScene" path="res://storefront_doors.tscn" id="4_ooowo"]
+[ext_resource type="PackedScene" path="res://town_car_details.tscn" id="5_rjkn1"]
+[ext_resource type="PackedScene" path="res://town_car_styles.tscn" id="6_b826m"]
+[ext_resource type="Script" uid="uid://dcsadkxaxnagt" path="res://player.gd" id="7_xw0t2"]
+[ext_resource type="PackedScene" uid="uid://caohunnqwg7og" path="res://assets/character.glb" id="8_x2f1p"]
+
+[sub_resource type="StandardMaterial3D" id="GroundMat"]
+albedo_color = Color(0.37, 0.52, 0.53, 1)
+
+[sub_resource type="PlaneMesh" id="GroundMesh"]
+material = SubResource("GroundMat")
+size = Vector2(200, 200)
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.57, 0.74, 0.8, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.83, 0.9, 1, 1)
+ambient_light_energy = 0.65
+reflected_light_source = 1
+
+[sub_resource type="CapsuleShape3D" id="Capsule"]
+radius = 0.11505
+height = 0.9027
+
+[node name="PolyTown" type="Node3D" unique_id=1998505075]
+script = ExtResource("1_n3h16")
+
+[node name="Town" parent="." unique_id=590874941 instance=ExtResource("2_e6y83")]
+
+[node name="WindowDisplays" parent="." unique_id=1841033923 instance=ExtResource("3_78xes")]
+
+[node name="StorefrontDoors" parent="." unique_id=1474208943 instance=ExtResource("4_ooowo")]
+
+[node name="CarDetails" parent="." unique_id=1637801485 instance=ExtResource("5_rjkn1")]
+
+[node name="CarStyles" parent="." unique_id=1416526592 instance=ExtResource("6_b826m")]
+
+[node name="Backdrop" type="MeshInstance3D" parent="." unique_id=1544285008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.91, 0)
+mesh = SubResource("GroundMesh")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1644315595]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=972441263]
+transform = Transform3D(0.81915206, 0.46984634, -0.32898995, 0, 0.57357645, 0.81915206, 0.57357645, -0.6710101, 0.46984634, 0, 0, 0)
+light_color = Color(1, 0.88, 0.74, 1)
+light_energy = 1.3
+shadow_enabled = true
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1849959330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 4)
+collision_layer = 2
+floor_snap_length = 0.22
+script = ExtResource("7_xw0t2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1640542166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45135, 0)
+shape = SubResource("Capsule")
+
+[node name="Visual" type="Node3D" parent="Player" unique_id=395396376]
+transform = Transform3D(-0.4425, 0, -3.868458e-08, 0, 0.4425, 0, 3.868458e-08, 0, -0.4425, 0, 0, 0)
+
+[node name="Character" parent="Player/Visual" unique_id=1725293405 instance=ExtResource("8_x2f1p")]
+
+[node name="CameraPivot" type="Node3D" parent="Player" unique_id=670591677]
+transform = Transform3D(1, 0, 0, 0, 0.97366637, 0.22797753, 0, -0.22797753, 0.97366637, 0, 0.6284, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Player/CameraPivot" unique_id=264421274]
+spring_length = 1.8585
+margin = 0.0664
+
+[node name="Camera3D" type="Camera3D" parent="Player/CameraPivot/SpringArm3D" unique_id=1208083573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.8585)
+current = true
+fov = 68.0
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=199668106]
+
+[node name="Panel" type="ColorRect" parent="HUD" unique_id=1648254698]
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 330.0
+offset_bottom = 115.0
+mouse_filter = 2
+color = Color(0.055, 0.095, 0.13, 0.83)
+
+[node name="Title" type="Label" parent="HUD/Panel" unique_id=549179254]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 8.0
+theme_override_font_sizes/font_size = 22
+text = "POLY TOWN"
+
+[node name="Controls" type="Label" parent="HUD/Panel" unique_id=734066999]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 41.0
+theme_override_font_sizes/font_size = 15
+text = "WASD move  •  Mouse look
+Shift run  •  Space jump  •  R reset"
+
+[node name="Status" type="Label" parent="HUD" unique_id=1296259260]
+offset_left = 24.0
+offset_top = 122.0
+theme_override_font_sizes/font_size = 14
+
+[node name="Interaction" type="Label" parent="HUD" unique_id=422495659]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -180.0
+offset_top = -65.0
+offset_right = 180.0
+offset_bottom = -25.0
+theme_override_colors/font_outline_color = Color(0.025, 0.035, 0.045, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1

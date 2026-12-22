@@ -1,0 +1,408 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/displays/cafe_shelf.glb" id="s_cafe"]
+[ext_resource type="PackedScene" path="res://assets/displays/studio_shelf.glb" id="s_studio"]
+[ext_resource type="PackedScene" path="res://assets/displays/market_shelf.glb" id="s_market"]
+[ext_resource type="PackedScene" path="res://assets/displays/books_shelf.glb" id="s_books"]
+[ext_resource type="PackedScene" path="res://assets/displays/workshop_shelf.glb" id="s_workshop"]
+[ext_resource type="PackedScene" path="res://assets/displays/bakery_shelf.glb" id="s_bakery"]
+
+[sub_resource type="StandardMaterial3D" id="lining"]
+albedo_color = Color(0.12, 0.095, 0.075, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="back"]
+material = SubResource("lining")
+size = Vector3(1.18, 0.99, 0.025)
+
+[sub_resource type="BoxMesh" id="side"]
+material = SubResource("lining")
+size = Vector3(0.025, 0.99, 0.43)
+
+[sub_resource type="BoxMesh" id="edge"]
+material = SubResource("lining")
+size = Vector3(1.18, 0.025, 0.43)
+
+[sub_resource type="StandardMaterial3D" id="glass"]
+transparency = 1
+albedo_color = Color(0.55, 0.78, 0.84, 0.09)
+roughness = 0.22
+
+[sub_resource type="QuadMesh" id="pane"]
+material = SubResource("glass")
+size = Vector2(1.16, 0.97)
+
+[node name="WindowDisplays" type="Node3D"]
+
+[node name="cafe_1" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, 5.78)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="cafe_1" instance=ExtResource("s_cafe")]
+
+[node name="Back" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="cafe_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="cafe_2" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, 8.62)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="cafe_2" instance=ExtResource("s_cafe")]
+
+[node name="Back" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="cafe_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="studio_1" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, -1.42)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="studio_1" instance=ExtResource("s_studio")]
+
+[node name="Back" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="studio_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="studio_2" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, 1.42)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="studio_2" instance=ExtResource("s_studio")]
+
+[node name="Back" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="studio_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="market_1" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, -8.62)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="market_1" instance=ExtResource("s_market")]
+
+[node name="Back" type="MeshInstance3D" parent="market_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="market_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="market_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="market_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="market_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="market_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="market_2" type="Node3D" parent="."]
+position = Vector3(-4.86, 0.325, -5.78)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="Shelf" parent="market_2" instance=ExtResource("s_market")]
+
+[node name="Back" type="MeshInstance3D" parent="market_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="market_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="market_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="market_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="market_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="market_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="books_1" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, 5.78)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="books_1" instance=ExtResource("s_books")]
+
+[node name="Back" type="MeshInstance3D" parent="books_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="books_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="books_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="books_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="books_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="books_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="books_2" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, 8.62)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="books_2" instance=ExtResource("s_books")]
+
+[node name="Back" type="MeshInstance3D" parent="books_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="books_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="books_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="books_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="books_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="books_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="workshop_1" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, -1.42)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="workshop_1" instance=ExtResource("s_workshop")]
+
+[node name="Back" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="workshop_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="workshop_2" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, 1.42)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="workshop_2" instance=ExtResource("s_workshop")]
+
+[node name="Back" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="workshop_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="bakery_1" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, -8.62)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="bakery_1" instance=ExtResource("s_bakery")]
+
+[node name="Back" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="bakery_1"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+
+[node name="bakery_2" type="Node3D" parent="."]
+position = Vector3(4.86, 0.325, -5.78)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Shelf" parent="bakery_2" instance=ExtResource("s_bakery")]
+
+[node name="Back" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(0, 0.485, -0.215)
+mesh = SubResource("back")
+
+[node name="Left" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(-0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Right" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(0.578, 0.485, -0.005)
+mesh = SubResource("side")
+
+[node name="Floor" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(0, 0, -0.005)
+mesh = SubResource("edge")
+
+[node name="Ceiling" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(0, 0.97, -0.005)
+mesh = SubResource("edge")
+
+[node name="Glass" type="MeshInstance3D" parent="bakery_2"]
+position = Vector3(0, 0.485, 0.202)
+mesh = SubResource("pane")
+cast_shadow = 0
+

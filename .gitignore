@@ -1,0 +1,12 @@
+# Godot 4
+data_*.json
+.godot/
+dist/
+export.cfg
+export_credentials.cfg
+
+# Misc
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

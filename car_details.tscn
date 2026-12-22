@@ -1,0 +1,246 @@
+[gd_scene load_steps=11 format=3]
+
+[sub_resource type="StandardMaterial3D" id="m_dark"]
+albedo_color = Color(0.035, 0.045, 0.05, 1)
+roughness = 0.82
+
+[sub_resource type="BoxMesh" id="b_dark"]
+material = SubResource("m_dark")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="m_chrome"]
+albedo_color = Color(0.56, 0.62, 0.65, 1)
+metallic = 0.65
+roughness = 0.32
+
+[sub_resource type="BoxMesh" id="b_chrome"]
+material = SubResource("m_chrome")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="m_head"]
+albedo_color = Color(1, 0.82, 0.46, 1)
+emission_enabled = true
+emission = Color(1, 0.73, 0.33, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="BoxMesh" id="b_head"]
+material = SubResource("m_head")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="m_tail"]
+albedo_color = Color(0.72, 0.025, 0.015, 1)
+emission_enabled = true
+emission = Color(0.8, 0.015, 0.005, 1)
+emission_energy_multiplier = 0.7
+
+[sub_resource type="BoxMesh" id="b_tail"]
+material = SubResource("m_tail")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="m_amber"]
+albedo_color = Color(0.95, 0.34, 0.015, 1)
+emission_enabled = true
+emission = Color(0.8, 0.22, 0.01, 1)
+emission_energy_multiplier = 0.35
+
+[sub_resource type="BoxMesh" id="b_amber"]
+material = SubResource("m_amber")
+size = Vector3(1, 1, 1)
+
+[node name="CarDetails" type="Node3D"]
+
+[node name="Detail0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.24, 0.46, 0.838)
+scale = Vector3(0.205, 0.145, 0.046)
+mesh = SubResource("b_dark")
+
+[node name="Detail1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.24, 0.465, 0.864)
+scale = Vector3(0.16, 0.102, 0.024)
+mesh = SubResource("b_head")
+
+[node name="Detail2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.24, 0.46, -0.838)
+scale = Vector3(0.2, 0.14, 0.044)
+mesh = SubResource("b_dark")
+
+[node name="Detail3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.24, 0.47, -0.864)
+scale = Vector3(0.16, 0.095, 0.025)
+mesh = SubResource("b_tail")
+
+[node name="Detail4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.24, 0.405, -0.866)
+scale = Vector3(0.13, 0.025, 0.025)
+mesh = SubResource("b_amber")
+
+[node name="Detail5" type="MeshInstance3D" parent="."]
+position = Vector3(0.24, 0.46, 0.838)
+scale = Vector3(0.205, 0.145, 0.046)
+mesh = SubResource("b_dark")
+
+[node name="Detail6" type="MeshInstance3D" parent="."]
+position = Vector3(0.24, 0.465, 0.864)
+scale = Vector3(0.16, 0.102, 0.024)
+mesh = SubResource("b_head")
+
+[node name="Detail7" type="MeshInstance3D" parent="."]
+position = Vector3(0.24, 0.46, -0.838)
+scale = Vector3(0.2, 0.14, 0.044)
+mesh = SubResource("b_dark")
+
+[node name="Detail8" type="MeshInstance3D" parent="."]
+position = Vector3(0.24, 0.47, -0.864)
+scale = Vector3(0.16, 0.095, 0.025)
+mesh = SubResource("b_tail")
+
+[node name="Detail9" type="MeshInstance3D" parent="."]
+position = Vector3(0.24, 0.405, -0.866)
+scale = Vector3(0.13, 0.025, 0.025)
+mesh = SubResource("b_amber")
+
+[node name="Detail10" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.355, 0.842)
+scale = Vector3(0.42, 0.065, 0.04)
+mesh = SubResource("b_dark")
+
+[node name="Detail11" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.302, 0.85)
+scale = Vector3(0.66, 0.028, 0.035)
+mesh = SubResource("b_chrome")
+
+[node name="Detail12" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.302, -0.85)
+scale = Vector3(0.66, 0.028, 0.035)
+mesh = SubResource("b_chrome")
+
+[node name="Detail13" type="MeshInstance3D" parent="."]
+position = Vector3(-0.374, 0.555, -0.27)
+scale = Vector3(0.026, 0.057, 0.19)
+mesh = SubResource("b_dark")
+
+[node name="Detail14" type="MeshInstance3D" parent="."]
+position = Vector3(-0.393, 0.562, -0.27)
+scale = Vector3(0.034, 0.026, 0.15)
+mesh = SubResource("b_chrome")
+
+[node name="Detail15" type="MeshInstance3D" parent="."]
+position = Vector3(-0.374, 0.555, 0.2)
+scale = Vector3(0.026, 0.057, 0.19)
+mesh = SubResource("b_dark")
+
+[node name="Detail16" type="MeshInstance3D" parent="."]
+position = Vector3(-0.393, 0.562, 0.2)
+scale = Vector3(0.034, 0.026, 0.15)
+mesh = SubResource("b_chrome")
+
+[node name="Detail17" type="MeshInstance3D" parent="."]
+position = Vector3(0.374, 0.555, -0.27)
+scale = Vector3(0.026, 0.057, 0.19)
+mesh = SubResource("b_dark")
+
+[node name="Detail18" type="MeshInstance3D" parent="."]
+position = Vector3(0.393, 0.562, -0.27)
+scale = Vector3(0.034, 0.026, 0.15)
+mesh = SubResource("b_chrome")
+
+[node name="Detail19" type="MeshInstance3D" parent="."]
+position = Vector3(0.374, 0.555, 0.2)
+scale = Vector3(0.026, 0.057, 0.19)
+mesh = SubResource("b_dark")
+
+[node name="Detail20" type="MeshInstance3D" parent="."]
+position = Vector3(0.393, 0.562, 0.2)
+scale = Vector3(0.034, 0.026, 0.15)
+mesh = SubResource("b_chrome")
+
+[node name="Detail21" type="MeshInstance3D" parent="."]
+position = Vector3(-0.17, 0.615, 0.49)
+scale = Vector3(0.044, 0.035, 0.042)
+mesh = SubResource("b_dark")
+
+[node name="Wiper22" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.055, -0.011087, -0.010181, 0.072, 0, 0.01253, -0.043, -0.014181, 0.007959, -0.1425, 0.664, 0.4525)
+mesh = SubResource("b_dark")
+
+[node name="Wiper23" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.215, -0.001277, 0.001965, 0.017, 0, 0.024922, -0.011, 0.024967, 0.000101, -0.1525, 0.7165, 0.4225)
+mesh = SubResource("b_dark")
+
+[node name="Detail24" type="MeshInstance3D" parent="."]
+position = Vector3(0.17, 0.615, 0.49)
+scale = Vector3(0.044, 0.035, 0.042)
+mesh = SubResource("b_dark")
+
+[node name="Wiper25" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.055, -0.011087, 0.010181, 0.072, 0, 0.01253, -0.043, 0.014181, 0.007959, 0.1425, 0.664, 0.4525)
+mesh = SubResource("b_dark")
+
+[node name="Wiper26" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.215, -0.001277, -0.001965, 0.017, 0, 0.024922, -0.011, -0.024967, 0.000101, 0.1525, 0.7165, 0.4225)
+mesh = SubResource("b_dark")
+
+
+[node name="DoorSeam0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, -0.416, 0.4325, -0.5)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.11, 0, -0.008485, 0.11, 0, 0.008485, 0, -0.012, 0, -0.361, 0.57, -0.5)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, -0.416, 0.4325, -0.03)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam3" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.11, 0, -0.008485, 0.11, 0, 0.008485, 0, -0.012, 0, -0.361, 0.57, -0.03)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam4" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, -0.416, 0.4325, 0.47)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam5" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.11, 0, -0.008485, 0.11, 0, 0.008485, 0, -0.012, 0, -0.361, 0.57, 0.47)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam6" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.012, 0, 0, 0, 0.012, 0.47, 0, 0, -0.416, 0.35, -0.265)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam7" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.012, 0, 0, 0, 0.012, 0.5, 0, 0, -0.416, 0.35, 0.22)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam8" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, 0.416, 0.4325, -0.5)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam9" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.11, 0, 0.008485, 0.11, 0, 0.008485, 0, 0.012, 0, 0.361, 0.57, -0.5)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam10" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, 0.416, 0.4325, -0.03)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam11" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.11, 0, 0.008485, 0.11, 0, 0.008485, 0, 0.012, 0, 0.361, 0.57, -0.03)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam12" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, -0.012, 0, 0.165, 0, 0, 0, 0, 0.012, 0.416, 0.4325, 0.47)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam13" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.11, 0, 0.008485, 0.11, 0, 0.008485, 0, 0.012, 0, 0.361, 0.57, 0.47)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam14" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.012, 0, 0, 0, 0.012, 0.47, 0, 0, 0.416, 0.35, -0.265)
+mesh = SubResource("b_dark")
+
+[node name="DoorSeam15" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.012, 0, 0, 0, 0.012, 0.5, 0, 0, 0.416, 0.35, 0.22)
+mesh = SubResource("b_dark")

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://car_style_0.tscn" id="0"]
+[ext_resource type="PackedScene" path="res://car_style_1.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://car_style_2.tscn" id="2"]
+
+[node name="TownCarStyles" type="Node3D"]
+
+[node name="CarStyle0" parent="." instance=ExtResource("0")]
+position = Vector3(-1.18, 0, 7.1)
+rotation = Vector3(0, 0, 0)
+
+[node name="CarStyle1" parent="." instance=ExtResource("1")]
+position = Vector3(1.17, 0, -1)
+rotation = Vector3(0, 3.141592653589793, 0)
+
+[node name="CarStyle2" parent="." instance=ExtResource("2")]
+position = Vector3(-1.17, 0, -7.8)
+rotation = Vector3(0, 0, 0)
+

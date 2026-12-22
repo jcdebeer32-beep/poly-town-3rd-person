@@ -1,0 +1,374 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="m_paint"]
+albedo_color = Color(0.165, 0.429, 0.423, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="b_paint"]
+material = SubResource("m_paint")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="m_seal"]
+albedo_color = Color(0.035, 0.045, 0.05, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="b_seal"]
+material = SubResource("m_seal")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="c_seal"]
+material = SubResource("m_seal")
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="m_alloy"]
+albedo_color = Color(0.62, 0.69, 0.73, 1)
+metallic = 0.7
+roughness = 0.3
+
+[sub_resource type="BoxMesh" id="b_alloy"]
+material = SubResource("m_alloy")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="c_alloy"]
+material = SubResource("m_alloy")
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="m_hub"]
+albedo_color = Color(0.21, 0.25, 0.27, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="b_hub"]
+material = SubResource("m_hub")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="c_hub"]
+material = SubResource("m_hub")
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[node name="CarStyle" type="Node3D"]
+
+[node name="Trim0" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.917, -0.01)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.6, 0.026, 0.61)
+mesh = SubResource("b_paint")
+
+[node name="Pillar1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.068, -0.029492, -0.007861, 0.32, 0, 0.017602, -0.21, -0.00955, 0.024277, -0.33, 0.755, 0.385)
+mesh = SubResource("b_paint")
+
+[node name="Pillar2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.068, 0.034394, -0.008629, 0.32, 0, 0.021027, 0.22, -0.010631, -0.027918, -0.33, 0.755, -0.41)
+mesh = SubResource("b_paint")
+
+[node name="Pillar3" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.069, -0.03125, 0, 0.313, 0.006889, 0, 0, 0, 0.032, -0.3325, 0.7545, -0.03)
+mesh = SubResource("b_seal")
+
+[node name="Pillar4" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.026, 0, 0, 0, 0.026, 0.58, 0, 0, -0.297, 0.914, -0.01)
+mesh = SubResource("b_paint")
+
+[node name="Pillar5" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.023, 0, 0, 0, 0.023, 1.01, 0, 0, -0.365, 0.601, -0.015)
+mesh = SubResource("b_seal")
+
+[node name="Pillar6" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.068, -0.029492, 0.007861, 0.32, 0, 0.017602, -0.21, 0.00955, 0.024277, 0.33, 0.755, 0.385)
+mesh = SubResource("b_paint")
+
+[node name="Pillar7" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.068, 0.034394, 0.008629, 0.32, 0, 0.021027, 0.22, 0.010631, -0.027918, 0.33, 0.755, -0.41)
+mesh = SubResource("b_paint")
+
+[node name="Pillar8" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.069, -0.03125, 0, 0.313, -0.006889, 0, 0, 0, 0.032, 0.3325, 0.7545, -0.03)
+mesh = SubResource("b_seal")
+
+[node name="Pillar9" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.026, 0, 0, 0, 0.026, 0.58, 0, 0, 0.297, 0.914, -0.01)
+mesh = SubResource("b_paint")
+
+[node name="Pillar10" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0.023, 0, 0, 0, 0.023, 1.01, 0, 0, 0.365, 0.601, -0.015)
+mesh = SubResource("b_seal")
+
+[node name="Pillar11" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.59, 0, 0, 0, 0, 0.023, 0, -0.023, 0, 0, 0.915, -0.3)
+mesh = SubResource("b_paint")
+
+[node name="Pillar12" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.59, 0, 0, 0, 0, 0.023, 0, -0.023, 0, 0, 0.915, 0.28)
+mesh = SubResource("b_paint")
+
+[node name="Rim13" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.145, 0.018, 0.145)
+mesh = SubResource("c_alloy")
+
+[node name="Rim14" type="MeshInstance3D" parent="."]
+position = Vector3(-0.511, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.119, 0.016, 0.119)
+mesh = SubResource("c_seal")
+
+[node name="Trim15" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.314, -0.52)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim16" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.266322, -0.454377)
+rotation = Vector3(1.256637, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim17" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.189178, -0.479443)
+rotation = Vector3(2.513274, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim18" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.189178, -0.560557)
+rotation = Vector3(3.769911, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim19" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.266322, -0.585623)
+rotation = Vector3(5.026548, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Rim20" type="MeshInstance3D" parent="."]
+position = Vector3(-0.529, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.045, 0.024, 0.045)
+mesh = SubResource("c_hub")
+
+[node name="Rim21" type="MeshInstance3D" parent="."]
+position = Vector3(-0.544, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.022, 0.012, 0.022)
+mesh = SubResource("c_alloy")
+
+[node name="Rim22" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.145, 0.018, 0.145)
+mesh = SubResource("c_alloy")
+
+[node name="Rim23" type="MeshInstance3D" parent="."]
+position = Vector3(-0.511, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.119, 0.016, 0.119)
+mesh = SubResource("c_seal")
+
+[node name="Trim24" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.314, 0.52)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim25" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.266322, 0.585623)
+rotation = Vector3(1.256637, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim26" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.189178, 0.560557)
+rotation = Vector3(2.513274, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim27" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.189178, 0.479443)
+rotation = Vector3(3.769911, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim28" type="MeshInstance3D" parent="."]
+position = Vector3(-0.523, 0.266322, 0.454377)
+rotation = Vector3(5.026548, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Rim29" type="MeshInstance3D" parent="."]
+position = Vector3(-0.529, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.045, 0.024, 0.045)
+mesh = SubResource("c_hub")
+
+[node name="Rim30" type="MeshInstance3D" parent="."]
+position = Vector3(-0.544, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.022, 0.012, 0.022)
+mesh = SubResource("c_alloy")
+
+[node name="Rim31" type="MeshInstance3D" parent="."]
+position = Vector3(0.5, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.145, 0.018, 0.145)
+mesh = SubResource("c_alloy")
+
+[node name="Rim32" type="MeshInstance3D" parent="."]
+position = Vector3(0.511, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.119, 0.016, 0.119)
+mesh = SubResource("c_seal")
+
+[node name="Trim33" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.314, -0.52)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim34" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.266322, -0.454377)
+rotation = Vector3(1.256637, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim35" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.189178, -0.479443)
+rotation = Vector3(2.513274, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim36" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.189178, -0.560557)
+rotation = Vector3(3.769911, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim37" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.266322, -0.585623)
+rotation = Vector3(5.026548, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Rim38" type="MeshInstance3D" parent="."]
+position = Vector3(0.529, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.045, 0.024, 0.045)
+mesh = SubResource("c_hub")
+
+[node name="Rim39" type="MeshInstance3D" parent="."]
+position = Vector3(0.544, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.022, 0.012, 0.022)
+mesh = SubResource("c_alloy")
+
+[node name="Rim40" type="MeshInstance3D" parent="."]
+position = Vector3(0.5, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.145, 0.018, 0.145)
+mesh = SubResource("c_alloy")
+
+[node name="Rim41" type="MeshInstance3D" parent="."]
+position = Vector3(0.511, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.119, 0.016, 0.119)
+mesh = SubResource("c_seal")
+
+[node name="Trim42" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.314, 0.52)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim43" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.266322, 0.585623)
+rotation = Vector3(1.256637, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim44" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.189178, 0.560557)
+rotation = Vector3(2.513274, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim45" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.189178, 0.479443)
+rotation = Vector3(3.769911, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Trim46" type="MeshInstance3D" parent="."]
+position = Vector3(0.523, 0.266322, 0.454377)
+rotation = Vector3(5.026548, 0, 0)
+scale = Vector3(0.018, 0.108, 0.025)
+mesh = SubResource("b_alloy")
+
+[node name="Rim47" type="MeshInstance3D" parent="."]
+position = Vector3(0.529, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.045, 0.024, 0.045)
+mesh = SubResource("c_hub")
+
+[node name="Rim48" type="MeshInstance3D" parent="."]
+position = Vector3(0.544, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963)
+scale = Vector3(0.022, 0.012, 0.022)
+mesh = SubResource("c_alloy")
+
+
+[node name="GroundedTire0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.445, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963267948966)
+scale = Vector3(0.18, 0.11, 0.18)
+mesh = SubResource("c_seal")
+
+[node name="GroundedTire1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.445, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963267948966)
+scale = Vector3(0.18, 0.11, 0.18)
+mesh = SubResource("c_seal")
+
+[node name="GroundedTire2" type="MeshInstance3D" parent="."]
+position = Vector3(0.445, 0.245, -0.52)
+rotation = Vector3(0, 0, 1.5707963267948966)
+scale = Vector3(0.18, 0.11, 0.18)
+mesh = SubResource("c_seal")
+
+[node name="GroundedTire3" type="MeshInstance3D" parent="."]
+position = Vector3(0.445, 0.245, 0.52)
+rotation = Vector3(0, 0, 1.5707963267948966)
+scale = Vector3(0.18, 0.11, 0.18)
+mesh = SubResource("c_seal")
+
+[node name="ExhaustPipe4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.23, 0.19, -0.825)
+rotation = Vector3(1.5707963267948966, 0, 0)
+scale = Vector3(0.043, 0.25, 0.043)
+mesh = SubResource("c_alloy")
+
+[node name="ExhaustTip5" type="MeshInstance3D" parent="."]
+position = Vector3(-0.23, 0.19, -0.944)
+rotation = Vector3(1.5707963267948966, 0, 0)
+scale = Vector3(0.052, 0.05, 0.052)
+mesh = SubResource("c_alloy")
+
+[node name="ExhaustOpening6" type="MeshInstance3D" parent="."]
+position = Vector3(-0.23, 0.19, -0.971)
+rotation = Vector3(1.5707963267948966, 0, 0)
+scale = Vector3(0.036, 0.008, 0.036)
+mesh = SubResource("c_seal")

@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://storefront_door.tscn" id="1"]
+
+[node name="StorefrontDoors" type="Node3D"]
+
+[node name="West_Minus7_2" parent="." instance=ExtResource("1")]
+position = Vector3(-4.49, 0.215, -7.2)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="West_0" parent="." instance=ExtResource("1")]
+position = Vector3(-4.49, 0.215, 0)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="West_7_2" parent="." instance=ExtResource("1")]
+position = Vector3(-4.49, 0.215, 7.2)
+rotation = Vector3(0, 1.5707963267948966, 0)
+
+[node name="East_Minus7_2" parent="." instance=ExtResource("1")]
+position = Vector3(4.49, 0.215, -7.2)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="East_0" parent="." instance=ExtResource("1")]
+position = Vector3(4.49, 0.215, 0)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="East_7_2" parent="." instance=ExtResource("1")]
+position = Vector3(4.49, 0.215, 7.2)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
